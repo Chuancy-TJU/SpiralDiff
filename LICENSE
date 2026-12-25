@@ -1,21 +1,27 @@
-MIT License
+SpiralDiff Non-Commercial License
 
 Copyright (c) 2026 Chuancy-TJU
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This license applies only to the portions of the SpiralDiff source code and
+associated code documentation for which the SpiralDiff project holds the
+necessary rights. It does not change the licenses of third-party materials,
+model weights, or datasets. Those materials remain subject to their own terms.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Permission is granted, free of charge, to use, copy, modify, and redistribute
+the covered software, in source or binary form, solely for non-commercial
+purposes, provided that the copyright notice, this license, and any applicable
+third-party notices are retained in all copies or substantial portions of the
+covered software. Recipients of redistributed covered software must receive it
+under these terms. Commercial use or distribution requires separate prior
+written permission from the relevant copyright holder(s).
+
+This license does not revoke permissions already validly granted for earlier
+versions of the covered software under their applicable licenses.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
 AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

@@ -5,7 +5,7 @@
     <img src="https://img.shields.io/badge/arXiv-2603.14885-B31B1B.svg?logo=arxiv&logoColor=red">
   </a>
   <img src="https://img.shields.io/badge/CVPR-2026-blue.svg">
-  <img src="https://img.shields.io/badge/License-Apache--2.0-green.svg">
+  <img src="https://img.shields.io/badge/License-Non--Commercial-green.svg">
 </p>
 
 > [**SpiralDiff: Spiral Diffusion with LoRA for RGB-to-RAW Conversion Across Cameras**](https://arxiv.org/abs/2603.14885)  
@@ -115,4 +115,6 @@ We sincerely thank the authors for releasing their code.
 
 ## 📄 License
 
-This project is released under the Apache-2.0 License. See [LICENSE](LICENSE) for details.
+The SpiralDiff project-owned source code is available for non-commercial use under the [SpiralDiff Non-Commercial License](LICENSE). Commercial use requires separate written permission. Third-party code remains subject to its original licenses; model weights and datasets are governed by their respective terms.
+
+Third-party references include [ResShift (S-Lab License 1.0)](third_party_licenses/ResShift-LICENSE.txt), [RAW-Diffusion (Apache-2.0)](third_party_licenses/RAW-Diffusion-LICENSE.txt), and the CC BY-NC-SA 4.0 notice in [ldm/modules/spade.py](ldm/modules/spade.py). Existing third-party notices and applicable license obligations continue to apply.
